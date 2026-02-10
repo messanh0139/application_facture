@@ -1,0 +1,15 @@
+=== DONNÉES EXTRAITES ===
+
+numero_facture: BL-202600913
+date: 02/02/2026
+fournisseur: COURILLEAU DISTRIBUTION - SAS
+adresse_fournisseur: Proulin Cou ri lleau 79250 NUEIL LES AUBIERS
+telephone: 05.49.65.48.00
+email: contact@courilleau-distri.fr
+siret: None
+numero_tva_intracommunautaire: COURILLEAU
+montant_ht: 1800.23
+tva: {'taux': 20.0, 'montant': 99.01}
+montant_ttc: 1899.24
+conditions_paiement: None
+date_echeance: None

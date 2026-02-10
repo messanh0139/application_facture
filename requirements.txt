@@ -1,0 +1,22 @@
+# Dépendances Python pour InvoiceExtract
+
+# Interface utilisateur
+streamlit>=1.30.0
+
+# OCR (Reconnaissance Optique de Caractères)
+pytesseract>=0.3.10
+Pillow>=10.3.0
+
+# Traitement d'images
+pdf2image>=1.16.3
+opencv-python-headless>=4.9.0.80
+
+# NLP (Traitement du Langage Naturel)
+spacy>=3.7.2
+# Pour installer le modèle français : python -m spacy download fr_core_news_sm
+
+# Expressions régulières et traitement de texte
+python-dateutil>=2.8.2
+
+# Utilitaires
+numpy>=1.26.0
